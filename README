@@ -1,0 +1,12 @@
+version: go version go1.24.6 linux/amd64
+
+how to start:
+git clone https://github.com/dkmfzf/crypto_2.git
+cd crypto_2
+go mod tidy
+
+use Makefile:
+make
+
+Golang:
+go run cmd/ib/main.go
